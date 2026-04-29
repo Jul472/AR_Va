@@ -1,0 +1,37 @@
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
+  </head>
+  <body>
+    <a-scene mindar-image="imageTargetSrc: ./img_targets.mind; maxTrack: 4; filterMinCF: 0.0001; filterBeta: 5000" vr-mode-ui="enabled: false">
+        <a-assets>
+            <img id="pieza-1" src="./Heart_hands_piezas/pieza_F01_C01.png">
+            <img id="pieza-2" src="./Heart_hands_piezas/pieza_F01_C02.png">
+            <img id="pieza-3" src="./Heart_hands_piezas/pieza_F02_C01.png">
+            <img id="pieza-4" src="./Heart_hands_piezas/pieza_F02_C02.png">
+        </a-assets>
+    
+    <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
+
+    <a-entity mindar-image-target="targetIndex: 0">
+        <a-plane src="#pieza-1" position="0 -0.2 0" width="1" height="1"></a-plane>
+    </a-entity>
+
+    <a-entity mindar-image-target="targetIndex: 1">
+        <a-plane src="#pieza-2" position="0 -0.2 0" width="1" height="1"></a-plane>
+    </a-entity>
+
+    <a-entity mindar-image-target="targetIndex: 2">
+        <a-plane src="#pieza-3" position="0 0.2 0" width="1" height="1"></a-plane>
+    </a-entity>
+
+    <a-entity mindar-image-target="targetIndex: 3">
+        <a-plane src="#pieza-4" position="0 0.2 0" width="1" height="1"></a-plane>
+    </a-entity>
+
+    </a-scene>
+
+  </body>
+</html>
